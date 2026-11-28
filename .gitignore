@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Node dependencies
+node_modules/
+frontend/node_modules/
+
+# Runtime / workspace dynamic folders (keep directory structure with .gitkeep if desired)
+past_papers/*
+!past_papers/.gitkeep
+course_materials/*
+!course_materials/.gitkeep
+output/*
+!output/.gitkeep
+
+# Environment variables & local secrets
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
